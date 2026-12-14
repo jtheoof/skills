@@ -102,6 +102,8 @@ Replace names in braces yourself, except `{id}`. All paths starting with
 
 - Job `activity_id`: 1 manufacturing, 3 time efficiency research, 4 material
   efficiency research, 5 copying, 8 invention, 9 or 11 reactions.
+- A finished job can still have the status `active`. If its `end_date` is in the
+  past, it's ready to deliver.
 - Blueprint `runs` is -1 for an original. `quantity` is -1 for an original and -2
   for a copy.
 - A colony is only recalculated when the player opens it in the game, so its
