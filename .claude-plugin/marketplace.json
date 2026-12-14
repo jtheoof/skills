@@ -1,0 +1,15 @@
+{
+  "name": "jtheoof-skills",
+  "description": "Claude Code plugins by jtheoof",
+  "owner": {
+    "name": "jtheoof",
+    "url": "https://github.com/jtheoof"
+  },
+  "plugins": [
+    {
+      "name": "eve",
+      "source": "./plugins/eve",
+      "description": "Read-only help with your own EVE Online characters: skills, industry, market, wallet and assets"
+    }
+  ]
+}
